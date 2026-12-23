@@ -122,5 +122,3 @@ application {
         }
     }
 }
-
-// Temporary comment: does this start a dependency scan?
