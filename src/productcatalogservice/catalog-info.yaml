@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: productcatalogservice
+  description: "Provides the list of products from a JSON file and ability to search products and get individual products."
+spec:
+  type: service
+  lifecycle: production
+  owner: user:JothishKamal

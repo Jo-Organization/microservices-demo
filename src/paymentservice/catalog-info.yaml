@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: paymentservice
+  description: "Charges the given credit card info (mock) with the given amount and returns a transaction ID."
+spec:
+  type: service
+  lifecycle: production
+  owner: user:JothishKamal
