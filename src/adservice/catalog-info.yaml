@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: adservice
+  description: "Provides text ads based on given context words."
+spec:
+  type: service
+  lifecycle: production

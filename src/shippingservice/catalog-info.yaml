@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shippingservice
+  description: "Gives shipping cost estimates based on the shopping cart. Ships items to the given address (mock)"
+spec:
+  type: service
+  lifecycle: production

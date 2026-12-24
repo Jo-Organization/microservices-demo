@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: recommendationservice
+  description: "Recommends other products based on what's given in the cart."
+spec:
+  type: service
+  lifecycle: production

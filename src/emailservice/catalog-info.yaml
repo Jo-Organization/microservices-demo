@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: emailservice
+  description: "Sends users an order confirmation email (mock)."
+spec:
+  type: service
+  lifecycle: production

@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cartservice
+  description: "Stores the items in the user's shopping cart in Redis and retrieves it."
+spec:
+  type: service
+  lifecycle: production

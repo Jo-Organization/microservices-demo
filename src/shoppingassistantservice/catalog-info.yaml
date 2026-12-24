@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shoppingassistantservice
+  description: "Adds a RAG-featured AI assistant to the frontend experience, helping users suggest products matching their home decor."
+spec:
+  type: service
+  lifecycle: production

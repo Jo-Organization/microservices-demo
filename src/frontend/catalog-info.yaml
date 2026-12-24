@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: frontend
+  description: "Exposes an HTTP server to serve the website. Does not require signup/login and generates session IDs for all users automatically."
+spec:
+  type: service
+  lifecycle: production
